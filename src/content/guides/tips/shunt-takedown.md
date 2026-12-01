@@ -68,7 +68,7 @@ For a longer online run, read [surviving rammers](/tips/survive-rammers-online/)
 
 ## Camera interruption and performance are separate checks
 
-If a camera transition disrupts your next input, record the action and location. Look for relevant camera or comfort options in the current build rather than assuming a setting exists under a particular name. Test one change in the same event if the option is available.
+If a camera transition disrupts your next input, record the action and location. Look for relevant camera or comfort options in the current build rather than assuming a setting exists under a particular name. Test one change in the same event if the option is available. For a broader view change, center dot or screen-effects comparison, see the [camera comfort settings guide](/tips/camera-comfort-settings/).
 
 If the image visibly freezes or the game crashes, switch to the [PC troubleshooting order](/pc-requirements/). A presentation effect, a frame-time hitch and a bad driving decision can feel similar during a hectic race, but they need different evidence. Do not change the vehicle's parts to solve an unconfirmed graphics issue.
 
