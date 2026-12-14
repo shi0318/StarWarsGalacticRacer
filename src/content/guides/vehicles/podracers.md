@@ -59,7 +59,7 @@ Before re-entering the campaign, check the selected craft and controls. Then set
 
 Because pods race separately, agree on vehicle and event before gathering friends. A speeder race is not evidence that the next queue includes pods. Check the actual menu together and distinguish the party size from the total number of participants the event can hold.
 
-The October 22 update increased online parties to six. It did not, by that fact alone, establish every possible private-room or local-play arrangement. Use the [multiplayer Tour guide](/six-player-tour-race-plan/) for group preparation and confirm the specific playlist you intend to enter. Avoid promising a friend a pod-only private session on the basis of an old community request.
+The October 22 update increased online parties to six. It did not, by that fact alone, establish every possible private-room or local-play arrangement. Use the [multiplayer Tour guide](/six-player-tour-race-plan/) for group preparation and confirm the specific playlist you intend to enter. Avoid promising a friend a pod-only private session on the basis of an old community request. The December 7, 2026 Speed Legends update did add six-player private lobbies and two free podracers, Clegg Holdfast and Mawhonic, bringing the playable roster to eight; confirm which playlist and vehicle options the current lobby actually offers before planning around them.
 
 ## A useful stopping point
 

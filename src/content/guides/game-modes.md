@@ -47,7 +47,7 @@ Stop repeating an event if you cannot state what the last attempt taught you. Ei
 
 ## Online races and full Tours
 
-The launch announcement describes quick races and full runs ending in a showdown on Derven Acos. The October 22 quality-of-life update increased the online party cap from three to six. A party cap is not the size of every race and is not a promise of an exclusive room. Keep those ideas separate when organizing friends.
+The launch announcement describes quick races and full runs ending in a showdown on Derven Acos. The October 22 quality-of-life update increased the online party cap from three to six. A party cap is not the size of every race. The December 7, 2026 Speed Legends update separately added six-player private lobbies, so an exclusive room is now an announced option rather than something to infer from the party cap. Keep those ideas separate when organizing friends, and check the current mode list before promising a particular session type.
 
 A quick race is easier to fit into an uncertain group schedule. A full Tour demands more continuity because the point is the sequence and its changes between races. Before entering one, agree whether the group wants to learn, compete seriously or simply try the mode. Decide what to do if someone disconnects. These agreements do not alter the game's rules, but they prevent a technical interruption from becoming an argument about what everyone intended.
 
