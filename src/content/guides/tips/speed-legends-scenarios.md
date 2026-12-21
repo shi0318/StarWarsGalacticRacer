@@ -33,7 +33,7 @@ sources:
 
 **The December 7, 2026 Speed Legends update added eight free single-player Scenarios, one built around each podracing pilot's preferred build. Finishing in the top three of the events inside a run grants additional perks and stat boosts that carry an advantage into the final showdown.** This applies to PS5, Xbox Series X|S and PC (Steam/Epic) installs of that free update. If you are still on the October 22 build, the Scenarios are not there yet; confirm the update before comparing notes with another player.
 
-This page answers one question: **how do you use the new Scenarios to prepare for the final showdown?** It is not the [Arcade practice guide](/tips/galactic-racer-arcade-practice-guide/), which helps you choose between Arcade, a Scenario and a campaign retry, and it is not the [six-player Tour plan](/six-player-tour-race-plan/), which is about a party. Here the goal is a single-player run whose top-three finishes feed a later race.
+This page answers one question: **how do you use the new Scenarios to prepare for the final showdown?** It is not the [Arcade practice guide](/tips/galactic-racer-arcade-practice-guide/), which helps you choose between Arcade, a Scenario and a campaign retry, and it is not the [six-player Tour plan](/six-player-tour-race-plan/), which is about a party. The separate [Speed Legends Vehicle Pack guide](/tips/speed-legends-vehicle-pack/) covers the four paid vehicles and their Arcade events, which are not part of these free Scenarios. Here the goal is a single-player run whose top-three finishes feed a later race.
 
 ## What the eight Scenarios are, and what is not published
 
