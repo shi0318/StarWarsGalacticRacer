@@ -69,3 +69,5 @@ If your goal is a first race, the [keyboard preset and rebinding guide](/keyboar
 ## Boundaries
 
 No official source here publishes handling numbers, lap times or a power ranking for the four vehicles. This page does not claim that one is faster, or that the Arcade leaderboards change campaign progression. A 2027 update is planned to add split-screen multiplayer and a Free Play mode with character, vehicle and planet choice, but no date is published and neither feature is available now; treat that as a roadmap, not a reason the pack is incomplete. Prices are a dated record of the announced SRPs and can change with regional pricing and sales.
+
+For the same update's private-lobby rules and control remapping, see the [private lobbies and input rebinding guide](/tips/private-lobbies-and-input-rebinding/).
